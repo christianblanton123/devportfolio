@@ -1,306 +1,55 @@
-﻿<!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Christian Blanton</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
-    <style>
-        img {
-            height: 300px;
-            width: 300px;
-            object-fit: cover;
-        }
-        div.gallery {
-        border: 1px solid #ccc;
-        width: 100%;
-        margin-left:auto;
-        margin-right:auto;
-    }
-
-        div.gallery:hover {
-            border: 1px solid #777;
-        }
-        iframe{
-            width:100%;
-        }
-        div.gallery img {
-            width: 100%;
-            height: auto;
-            display:block;
-            margin-left:auto;
-            margin-right:auto;
-        }
-
-    div.desc {
-        padding: 15px;
-        text-align: center;
-    }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turtle Town by Christian Blanton</title>
+<meta name="description" content="Build a town on the back of a walking turtle. Built the enemy AI and combat, from targeting and attacks to stealing resources and retreating.">
+<meta property="og:title" content="Turtle Town by Christian Blanton">
+<meta property="og:description" content="Build a town on the back of a walking turtle. Built the enemy AI and combat, from targeting and attacks to stealing resources and retreating.">
+<meta property="og:image" content="https://christianblanton123.github.io/devportfolio/img/share.jpg">
+<meta name="theme-color" content="#0f1613">
+<link rel="stylesheet" href="style.css">
 </head>
+<body class="project" style="--glow: url(img/turtletown-map-glow.webp)">
 
-<body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
-    <!-- End #mobile-menu-toggle -->
-    <header class="sticky">
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="index.html" class="no-scroll">Home</a>
-            </li>
-        </ul>
-    </header>
-    <!-- End header -->
+<header class="top">
+  <a class="home-link" href="./">Christian Blanton</a>
+  <nav aria-label="Main">
+    <a href="./">Projects</a>
+    <a href="about.html">About</a>
+    <a href="about.html#contact">Contact</a>
+    <a href="https://www.linkedin.com/in/christian-blanton-8455ba221/">LinkedIn</a>
+    <a href="https://github.com/christianblanton123">GitHub</a>
+  </nav>
+</header>
 
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Christian Blanton</h1>
-            <h2>Gameplay/Graphics Engineer</h2>
+<main>
+  <a class="media" href="https://www.youtube.com/watch?v=Ga3W-JJLRq8">
+    <img src="img/turtletown-map.webp" width="1600" height="900" alt="The turtle wades across a river with the town on its shell." fetchpriority="high">
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the trailer</span>
+  </a>
+  <div class="words">
+    <h1>Turtle Town</h1>
+    <p class="what">Build a town on the back of a walking turtle</p>
+    <ul>
+      <li>Built the enemy AI and combat, from targeting and attacks to stealing resources and retreating.</li>
+      <li>Made it out of states and actions that designers could combine without code.</li>
+    </ul>
+    <p class="buttons">
+      <a class="button" href="https://turtletown.itch.io/turtle-town">See it on itch.io</a>
+    </p>
+  </div>
+  <dl>
+    <div><dt>Role</dt><dd>Engineering</dd></div>
+    <div><dt>Team</dt><dd>More than 25 people</dd></div>
+    <div><dt>Made with</dt><dd>Unity</dd></div>
+  </dl>
+</main>
 
-        </div>
-        <!-- End #lead-content -->
+<footer>
+  <a href="myriadmagnets.html">Next: Myriad Magnets</a>
+</footer>
 
-        <div id="lead-overlay"></div>
-
-        <!-- End #lead-down -->
-    </div>
-    <!-- End #lead -->
-
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">Turtle Town</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        Turtle Town is a 2D PC base-building game where players construct and defend a town on the back of a moving turtle.<br /><br />
-                       
-                        USC Advanced Game Project; team of 25+ people.<br />
-                        <em>Unity, Perforce, Git, C#</em><br />
-                        <a href="https://turtletown.itch.io/turtle-town">Itch Page</a>
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #about -->
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Trailer</h2>
-        <div class="education-block">
-            <p align="center">
-                <iframe height="315" src="https://www.youtube.com/embed/Ga3W-JJLRq8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </p>
-
-        </div>
-        <h3>Code Sample</h3>
-        <div class="education-block">
-            <div class="gallery">
-                <a href="https://gyazo.com/0d3862919af86cfd762ee263c89803d1"><img src="https://i.gyazo.com/0d3862919af86cfd762ee263c89803d1.png" alt="Image from Gyazo" width="913" /></a>
-                <div class="desc">State Script Code. Essentially, it executes all the actions for it's appropriate controller (e.g. enemy) and checks if it should transition to another state based on decision satisfiability.</div>
-            </div>
-            <div class="gallery">
-                <a href="https://gyazo.com/1ee2398d00315505813823f9883df278"><img src="https://i.gyazo.com/1ee2398d00315505813823f9883df278.gif" alt="Image from Gyazo" /></a>
-                <div class="desc">An example of when the state script is used is when the Squirrelbots wander around and chase the player. I programmed Squirrelbots to wander until the character aggros them.</div>
-            </div>
-
-            <div class="gallery">
-                <a href="https://gyazo.com/5e96153e9be67abd2390621daa324400"><img src="https://i.gyazo.com/5e96153e9be67abd2390621daa324400.png" alt="Image from Gyazo" width="550" /></a>
-                <div class="desc">There are several states for each enemy, but here is an overview of the scriptable objects and layout of the Squirrelbot Wander state.</div>
-            </div>
-        </div>
-        <h2 class="heading">My Contributions</h2>
-        <h3>Programming</h3>
-        <div class="education-block">
-            <p>
-                <ul>
-                    <li>
-                        Implemented state-based AI for enemies including unique movement, attacking patterns including dashing and retreating, ability to steal resources
-                        from player, spawning and despawning functionality.
-                    </li>
-                    <li>
-                        Created enemies as specified by design team with unique targeting and melee/projectile attacks.
-                    </li>
-                    <li>
-                        Coded scripts so enemies would properly play animations according to their current state.
-                    </li>
-                    <li>
-                        Stored enemy data, states, decisions, and actions using scriptable objects.
-                    </li>
-                    <li>
-                        Created enemy spawners utilizing object pooling.
-                    </li>
-                    <li>
-                        Debugged building health/enemy interactions so enemies would properly attack and retreat.
-                    </li>
-                </ul>
-            </p>
-
-        </div>
-        <h3>3D Modeling</h3>
-        <div class="education-block">
-            <p>
-                <ul>
-                    <li>
-                        Modeled and animated the main character, Tortimer, in Autodesk Maya. Released a promotional video of this animation. You can view him at the top of the page behind my name!
-                    </li>
-                </ul>
-            </p>
-
-        </div>
-        <h3>Other</h3>
-        <div class="education-block">
-            <p>
-                <ul>
-                    <li>
-                        Actively participated in standups, team meetings, and AGILE sprint planning.
-                    </li>
-                    <li>
-                        Effectively communicated among cross-disciplinary team members on relevant tasks.
-                    </li>
-                </ul>
-            </p>
-        </div>
-
-
-        <!-- End .education-block -->
-    </div>
-    <!-- End #education -->
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/unstoppaball.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Unstoppaball</h3>
-                        <p>
-                            I created art, programmed gameplay mechanics, and made impactful animations in the side-scrolling platformer Unstoppaball!
-                        </p>
-                        <a href="unstoppaball.html#about">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <a href="https://gyazo.com/8ace36c5b3fc9ea9b0b208549872c4d3"><img src="https://i.gyazo.com/8ace36c5b3fc9ea9b0b208549872c4d3.png" alt="Image from Gyazo" width="1019" /></a>
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Mario Kart</h3>
-                        <p>
-                            I programmed vehicle controls for players and CPUs in my version of Mario Kart!
-                        </p>
-                        <a href="mariokart.html#about">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/OPENGL.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Graphics Projects</h3>
-                        <p>
-                            Check out my ray tracer, rollercoaster, and heightmap!
-                        </p>
-                        <a href="opengl.html#about">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/myriadmagnets.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Myriad Magnets</h3>
-                        <p>
-                            I programmed UI, graphics options, and particle/lighting VFX in the underwater puzzle game Myriad Magnets!
-                        </p>
-                        <a href="myriadmagnets.html#about">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-            </div>
-        </div>
-    </div>
-    <!-- End #projects -->
-    <!-- End #skills -->
-
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form action="https://formspree.io/f/mgebeayn"
-                  method="POST">
-                <label>
-                    Your email:
-                    <input type="email" name="email">
-                </label>
-                <label>
-                    Your message:
-                    <textarea name="message"></textarea>
-                </label>
-                <!-- your other form fields go here -->
-                <button type="submit">Send</button>
-            </form>
-        </div>
-        <!-- End #contact-form -->
-    </div>
-    <!-- End #contact -->
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; <span id="current-year">2024</span> Christian Blanton
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/christianblanton123" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/christian-blanton-8455ba221/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
 </body>
-
 </html>
