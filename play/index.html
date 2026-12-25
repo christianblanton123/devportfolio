@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Unstoppaball</title>
+<meta name="description" content="Smash through a city as a wrecking ball, in your browser.">
+<meta property="og:title" content="Play Unstoppaball">
+<meta property="og:description" content="Smash through a city as a wrecking ball, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://christianblanton123.github.io/devportfolio/play/">
+<meta property="og:image" content="https://christianblanton123.github.io/devportfolio/img/share-unstoppaball.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://christianblanton123.github.io/devportfolio/play/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1613">
+<link rel="stylesheet" href="../style.css">
+<style>
+  body { display: grid; grid-template-rows: auto 1fr; height: 100vh; height: 100dvh; min-height: 0; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; min-height: 60px; padding: 6px 18px; }
+  .bar a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: .35em; }
+  .stage { position: relative; min-height: 0; container-type: size; display: grid; place-items: center; background: #09182e; }
+  #game { display: block; outline: 0; width: min(100cqw, 100cqh * 16 / 9); height: min(100cqh, 100cqw * 9 / 16); }
+  .status { position: absolute; padding: 1.5rem; text-align: center; font-size: 1.25rem; font-weight: 600; }
+  progress { display: block; width: min(320px, 70vw); height: 12px; margin: 1rem auto 0; accent-color: var(--ball); }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a href="../unstoppaball.html">Back to Unstoppaball</a>
+  <button class="button" id="fullscreen" hidden>Full screen</button>
+</header>
+
+<main class="stage">
+  <canvas id="game" tabindex="-1" aria-label="Unstoppaball"></canvas>
+  <div class="status" id="status" role="status">
+    <p id="message">This game needs JavaScript.</p>
+    <progress id="progress" aria-label="Loading" max="1" value="0" hidden></progress>
+  </div>
+</main>
+
+<script>
+  const get = id => document.getElementById(id);
+  const canvas = get('game'), progress = get('progress'), fullscreen = get('fullscreen');
+  const say = text => { get('message').textContent = text; progress.hidden = true; get('status').hidden = false; };
+  const fail = () => say('The game could not start in this browser. Try Chrome, Edge or Firefox on a computer.');
+
+  async function start() {
+    say('Loading Unstoppaball');
+    progress.hidden = false;
+    const game = await createUnityInstance(canvas, {
+      dataUrl: 'game.data.unityweb',
+      frameworkUrl: 'game.framework.js.unityweb',
+      codeUrl: 'game.wasm.unityweb',
+      companyName: 'DefaultCompany',
+      productName: 'Unstoppaball',
+      productVersion: '1.0',
+    }, done => { progress.value = done; });
+    get('status').hidden = true;
+    fullscreen.hidden = false;
+    fullscreen.onclick = () => { game.SetFullscreen(1); fullscreen.blur(); };
+  }
+
+  if (matchMedia('(any-pointer: fine)').matches) {
+    const loader = document.createElement('script');
+    loader.src = 'game.loader.js';
+    loader.onload = () => start().catch(fail);
+    loader.onerror = fail;
+    document.body.append(loader);
+  } else {
+    say('This one needs a computer with a keyboard and mouse.');
+  }
+</script>
+
+</body>
+</html>
